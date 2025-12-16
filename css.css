@@ -1,0 +1,21 @@
+luxury-car-website/
+│
+├── index.html          <-- Home page
+├── about.html
+├── models.html
+├── model-detail.html
+├── dealers.html
+├── news.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── main.js
+│   └── filter.js
+│
+├── images/
+│   └── placeholder images
+└── assets/
+    └── marble-texture.jpg
